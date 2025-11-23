@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Chai Tracker</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <!--navbar-->
+        <div class="topnav">
+            <a href="contact.html">Contact</a>
+            <a class="active" href="chai.html">Chai Tracker</a>
+            <a href="projects.html">Projects</a>
+            <a href="index.html">Home</a>
+          <div class="topnav-left">
+            <div class='githublink'><a href = "https://github.com/marmarkam" target="blank">
+                <img src='github-dark.png' class='nav-topleft' alt = 'githublink'></a></div>
+          </div>
+        </div> 
+        
+    <div class='chai-layout'>
+        <div class='chaipic'><img src="chai.jpg" width="500" height="500" alt="My cat, Chai"></div>
+
+        
+        <!-- Chai Tracker -->
+      <section class="tracker" aria-labelledby="chai-heading">
+        <h2 id="chai-heading">🐾 Chai Tracker</h2>
+        <p>Track when you last fed or played with Chai.</p>
+
+        <label for="lastFed">When was Chai last fed?</label>
+        <input type="datetime-local" id="lastFed" name="lastFed">
+
+        <label for="lastPlay">When did you last play with Chai?</label>
+        <input type="datetime-local" id="lastPlay" name="lastPlay">
+
+        <div style="margin-top:1rem;">
+          <button id="updateBtn" type="button">Update Tracker</button>
+          <button id="clearBtn" type="button">Clear</button>
+        </div>
+
+        <p id="trackerOutput" style="margin-top:1rem; font-style: italic;"></p>
+      </section>
+    </div>
+        <footer>
+      <p>© 2025 Maryam Khan</p>
+    </footer>  
+    </body>
+</html>
